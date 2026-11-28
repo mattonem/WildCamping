@@ -28,10 +28,7 @@ jobs:
         id: smalltalkci
         with:
           smalltalk-image: 'Pharo64-13'
-          cache: 'smalltalk-image'
       - uses: browser-actions/setup-chrome@v1
-        with:
-          cache: 'chrome-version'
       - run: chromium --version
       - name: run tests
         uses: coactions/setup-xvfb@v1.0.1
