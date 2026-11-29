@@ -33,9 +33,11 @@ WebJobWorkerWrapper >> worker: aWorker [
 
 	worker := aWorker.
 	worker onmessage: [ :aMessage |
-		| aJob originJob |
-		aJob := PhxJsonReader readFromString: aMessage data.
-		originJob := jobs removeKey: aJob id.
-		originJob ifNotNil: [
-			originJob finish: aJob data ] ]
+			| data aJob originJob |
+			data := PhxJsonReader readFromString: aMessage data.
+			(data hasOrInheritsProperty: #id)
+				ifTrue: [
+						originJob := jobs removeKey: data id.
+						originJob ifNotNil: [ originJob finish: data data ] ]
+				ifFalse: [ announcer announce: data ] ]
 ]
