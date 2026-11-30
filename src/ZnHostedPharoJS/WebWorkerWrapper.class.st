@@ -35,12 +35,17 @@ WebWorkerWrapper >> initialize [
 
 { #category : 'as yet unclassified' }
 WebWorkerWrapper >> postMessage: anObject [
-	^ worker postMessage: anObject asPhxJsonString 
+	^ self postMessage: anObject transfer: anObject transferables
 ]
 
 { #category : 'as yet unclassified' }
 WebWorkerWrapper >> postMessage: anObject transfer: aTransferableObject [
-	^ worker postMessage: anObject asPhxJsonString transfer: aTransferableObject
+
+	^ worker
+		  postMessage: {
+				  anObject asPhxJsonString.
+				  aTransferableObject }
+		  transfer: aTransferableObject
 ]
 
 { #category : 'as yet unclassified' }

@@ -17,15 +17,11 @@ WebJobWorker >> start [
 
 	onmessage := [ :aMessage |
 		             | job |
-		             aMessage data isArray
-			             ifTrue: [
-					             job := PhxJsonReader readFromString:
-						                    aMessage data first asString.
-					             job data:
-						             (self onMessage:
-							              (job data transferable: aMessage data second)) ]
-			             ifFalse: [
-					             job := PhxJsonReader readFromString: aMessage data.
-					             job data: (self onMessage: job data) ].
+		             job := PhxJsonReader readFromString:
+			                    aMessage data first.
+		             job data:
+			             (self onMessage:
+				              (job data transferables: aMessage data second)).
+
 		             self postMessage: job ]
 ]

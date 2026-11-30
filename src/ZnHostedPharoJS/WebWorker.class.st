@@ -40,7 +40,7 @@ WebWorker >> onMessage: aMessage [
 { #category : 'start-stop' }
 WebWorker >> postMessage: aMessage [
 
-	self _postMessage: aMessage asPhxJsonString
+	self _postMessage: aMessage asPhxJsonString 
 ]
 
 { #category : 'start-stop' }

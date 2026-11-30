@@ -53,3 +53,8 @@ WWJob >> id [
 WWJob >> initialize [ 
 	id := WCUUIDGeneratorWrapper next
 ]
+
+{ #category : 'accessing' }
+WWJob >> transferables [
+	^ data transferables
+]
