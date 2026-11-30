@@ -29,6 +29,23 @@ WebJobWorkerWrapper >> postMessage: anObject [
 ]
 
 { #category : 'as yet unclassified' }
+WebJobWorkerWrapper >> postMessage: anObject transfer: aTransferableObject [
+
+	| aJob |
+	aJob := WWJob new
+		        data: anObject;
+		        yourself.
+	jobs at: aJob id put: aJob.
+
+	worker
+		postMessage: {
+				aJob asPhxJsonString.
+				aTransferableObject }
+		tranfer: aTransferableObject.
+	^ aJob
+]
+
+{ #category : 'as yet unclassified' }
 WebJobWorkerWrapper >> worker: aWorker [
 
 	worker := aWorker.

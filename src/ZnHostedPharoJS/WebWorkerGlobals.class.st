@@ -5,6 +5,7 @@ Class {
 		'Event',
 		'Worker',
 		'WorkerEventBus',
+		'globalThis',
 		'onmessage'
 	],
 	#category : 'ZnHostedPharoJS-Objects',
