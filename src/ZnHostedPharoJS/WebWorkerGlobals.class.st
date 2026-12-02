@@ -6,7 +6,9 @@ Class {
 		'Worker',
 		'WorkerEventBus',
 		'globalThis',
-		'onmessage'
+		'onmessage', 
+		'Int32Array', 
+		'SharedArrayBuffer'
 	],
 	#category : 'ZnHostedPharoJS-Objects',
 	#package : 'ZnHostedPharoJS',
