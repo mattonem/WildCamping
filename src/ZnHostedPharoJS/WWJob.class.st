@@ -1,6 +1,8 @@
 Class {
 	#name : 'WWJob',
 	#superclass : 'Object',
+	#traits : 'GBWWTranferableAnnouncement',
+	#classTraits : 'GBWWTranferableAnnouncement classTrait',
 	#instVars : [
 		'id',
 		'data',
@@ -22,6 +24,12 @@ WWJob >> allPhxJsonInstvarNames [
 { #category : 'accessing' }
 WWJob >> buffers [
 	^ data buffers
+]
+
+{ #category : 'accessing' }
+WWJob >> buffers: anArray [
+
+	data buffers: anArray
 ]
 
 { #category : 'accessing' }
@@ -62,4 +70,9 @@ WWJob >> initialize [
 { #category : 'accessing' }
 WWJob >> transferables [
 	^ data transferables
+]
+
+{ #category : 'accessing' }
+WWJob >> transferables: anArray [
+	data transferables: anArray 
 ]

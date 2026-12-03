@@ -35,11 +35,11 @@ WebWorkerWrapper >> initialize [
 
 { #category : 'as yet unclassified' }
 WebWorkerWrapper >> postMessage: anObject [
-	^ self postMessage: anObject transfer: anObject transferables buffers: anObject buffers
+	^ self postMessage: anObject transferables: anObject transferables buffers: anObject buffers
 ]
 
 { #category : 'as yet unclassified' }
-WebWorkerWrapper >> postMessage: anObject transfer: aTransferableObject buffers: buffers [
+WebWorkerWrapper >> postMessage: anObject transferables: aTransferableObject buffers: buffers [
 
 	^ worker
 		  postMessage: {
