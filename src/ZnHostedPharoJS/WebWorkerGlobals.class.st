@@ -3,12 +3,12 @@ Class {
 	#superclass : 'PjJavascriptGlobals',
 	#classVars : [
 		'Event',
+		'Int32Array',
+		'SharedArrayBuffer',
 		'Worker',
 		'WorkerEventBus',
 		'globalThis',
-		'onmessage', 
-		'Int32Array', 
-		'SharedArrayBuffer'
+		'onmessage'
 	],
 	#category : 'ZnHostedPharoJS-Objects',
 	#package : 'ZnHostedPharoJS',

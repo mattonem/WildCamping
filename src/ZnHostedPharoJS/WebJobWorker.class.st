@@ -19,9 +19,9 @@ WebJobWorker >> start [
 		             | job |
 		             job := PhxJsonReader readFromString:
 			                    aMessage data first.
-		             job data:
-			             (self onMessage:
-				              (job data transferables: aMessage data second)).
+		             job transferables: aMessage data first second.
+		             job buffers: aMessage data first third.
+		             job data: (self onMessage: job).
 
 		             self postMessage: job ]
 ]

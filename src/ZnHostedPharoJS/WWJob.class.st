@@ -20,6 +20,11 @@ WWJob >> allPhxJsonInstvarNames [
 ]
 
 { #category : 'accessing' }
+WWJob >> buffers [
+	^ data buffers
+]
+
+{ #category : 'accessing' }
 WWJob >> callbackBlock: anObject [
 
 	callbackBlock := anObject
