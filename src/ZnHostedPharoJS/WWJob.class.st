@@ -1,8 +1,8 @@
 Class {
 	#name : 'WWJob',
 	#superclass : 'Object',
-	#traits : 'GBWWTranferableAnnouncement',
-	#classTraits : 'GBWWTranferableAnnouncement classTrait',
+	#traits : 'WWTranferableAnnouncement',
+	#classTraits : 'WWTranferableAnnouncement classTrait',
 	#instVars : [
 		'id',
 		'data',
