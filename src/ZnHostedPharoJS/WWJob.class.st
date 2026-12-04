@@ -23,7 +23,7 @@ WWJob >> allPhxJsonInstvarNames [
 
 { #category : 'accessing' }
 WWJob >> buffers [
-	^ data buffers
+	
 ]
 
 { #category : 'accessing' }
@@ -69,7 +69,7 @@ WWJob >> initialize [
 
 { #category : 'accessing' }
 WWJob >> transferables [
-	^ data transferables
+	
 ]
 
 { #category : 'accessing' }
