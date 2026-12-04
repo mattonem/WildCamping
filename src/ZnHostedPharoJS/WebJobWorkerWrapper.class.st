@@ -39,7 +39,7 @@ WebJobWorkerWrapper >> worker: aWorker [
 
 	worker := aWorker.
 	worker onmessage: [ :aMessage |
-			| data aJob originJob |
+			| data originJob |
 			data := PhxJsonReader readFromString: aMessage data.
 			(data hasOrInheritsProperty: #id)
 				ifTrue: [

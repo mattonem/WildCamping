@@ -39,7 +39,6 @@ WebWorker >> onMessage: aMessage [
 
 { #category : 'start-stop' }
 WebWorker >> postMessage: aMessage [
-	console log: aMessage.
 	self _postMessage: (aMessage
 			 transferables;
 			 buffers;

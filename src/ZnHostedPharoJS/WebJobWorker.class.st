@@ -22,6 +22,6 @@ WebJobWorker >> start [
 		             job transferables: aMessage data second.
 		             job buffers: aMessage data third.
 		             job data: (self onMessage: job data).
-		             console log: job.
+
 		             self postMessage: job ]
 ]
