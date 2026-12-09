@@ -2,6 +2,7 @@ Class {
 	#name : 'WebWorkerGlobals',
 	#superclass : 'PjJavascriptGlobals',
 	#classVars : [
+		'Atomics',
 		'Event',
 		'Int32Array',
 		'SharedArrayBuffer',
