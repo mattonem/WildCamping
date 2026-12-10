@@ -12,7 +12,7 @@ BaselineOfCamping >> baseline: spec [
 	spec for: #common do: [
 		spec
 			baseline: 'PharoJS'
-			with: [ spec repository: 'github://PharoJS/mattonem:deleteFromDict' ].
+			with: [ spec repository: 'github://mattonem/PharoJS:deleteFromDict' ].
 
 		spec baseline: 'Seaside3' with: [
 			spec
