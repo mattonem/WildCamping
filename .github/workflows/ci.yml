@@ -19,6 +19,8 @@ jobs:
   build:
     # The type of runner that the job will run on
     runs-on: ubuntu-latest
+    env: 
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       - uses: actions/checkout@v3
@@ -51,11 +53,6 @@ jobs:
         id: smalltalkci
         with:
           smalltalk-image: 'Pharo64-13'
-     
-      - run: chromium --version
-      - name: run tests
-        uses: coactions/setup-xvfb@v1.0.1
-        env: 
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          run: smalltalkci -s ${{ steps.smalltalkci.outputs.smalltalk-image }}
+      - run: smalltalkci -s ${{ steps.smalltalkci.outputs.smalltalk-image }}
+        shell: bash
+        timeout-minutes: 15

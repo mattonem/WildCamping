@@ -2,7 +2,7 @@
 
 [![Coverage Status](https://coveralls.io/repos/github/mattonem/WildCamping/badge.svg?branch=master)](https://coveralls.io/github/mattonem/WildCamping?branch=master)
 [![Continuous Integration (CI)](https://github.com/mattonem/WildCamping/actions/workflows/ci.yml/badge.svg)](https://github.com/mattonem/WildCamping/actions/workflows/ci.yml)
-![Static Badge](https://img.shields.io/badge/Pharo%20Smalltalk-11-ff69b4)
+![Static Badge](https://img.shields.io/badge/Pharo%20Smalltalk-13-ff69b4)
 
 A web component framework for building interactive web applications in [Pharo Smalltalk](https://pharo.org/). WildCamping leverages [PharoJS](https://github.com/PharoJS/PharoJS) to transpile Smalltalk code to JavaScript, enabling you to write full-stack web applications entirely in Pharo.
 
