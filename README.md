@@ -16,7 +16,7 @@ WildCamping is a component-oriented framework that bridges the gap between serve
 - **Automatic JavaScript Generation**: Write your component logic in Pharo and automatically generate optimized JavaScript for browser execution
 - **Reusable Components**: Encapsulated, composable components with clear separation of concerns and lifecycle management
 - **Dynamic Updates**: Support for interactive components that respond to user events and update dynamically without page reloads
-- **WebWorker Integration**: Leverage browser WebWorkers via the Job interface for offloading compute-intensive tasks (WIP)
+- **WebWorker Integration**: Leverage browser WebWorkers via the Job interface for offloading compute-intensive tasks
 
 ## Getting Started
 
