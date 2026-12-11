@@ -24,16 +24,17 @@ WCHelloWorldApp class >> appClasses [
 ]
 
 { #category : 'description' }
-WCHelloWorldApp class >> bridgeClass [
-	<pharoJsSkip>
-	^ PjBridge
-]
-
-{ #category : 'description' }
 WCHelloWorldApp class >> bridgeClientClass [
 	<pharoJsSkip>
 	
 	^ PjZnHostedBrowserBridgeClient
+]
+
+{ #category : 'as yet unclassified' }
+WCHelloWorldApp class >> exporterClass [
+	<pharoJsSkip>
+	
+	^ PjFileExporterWithIndexHtml
 ]
 
 { #category : 'description' }

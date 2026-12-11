@@ -69,22 +69,15 @@ WCHtmlCanvas >> canvas [
 	^ self tag: 'canvas'
 ]
 
-{ #category : 'tags-text' }
-WCHtmlCanvas >> code [
-	^ self brush: WCCodeTag new
-]
-
 { #category : 'accessing' }
 WCHtmlCanvas >> checkbox [
 
 	^ self brush: WCCheckboxInputTag new
 ]
 
-{ #category : 'tags-styles' }
-WCHtmlCanvas >> div [
-	"Defines a section in a document."
-
-	^ self tag: 'div'
+{ #category : 'tags-text' }
+WCHtmlCanvas >> code [
+	^ self brush: WCCodeTag new
 ]
 
 { #category : 'tags-lists' }
@@ -102,9 +95,16 @@ WCHtmlCanvas >> descriptionTerm [
 	^ self brush: WCDescriptionTermTag new
 ]
 
-{ #category : 'tags-text' }
-WCHtmlCanvas >> emphasis [
-	^ self brush: WCEmphasisTag new
+{ #category : 'tags-semantic' }
+WCHtmlCanvas >> details [
+	^ self brush: WCDetailsTag new
+]
+
+{ #category : 'tags-styles' }
+WCHtmlCanvas >> div [
+	"Defines a section in a document."
+
+	^ self tag: 'div'
 ]
 
 { #category : 'accessing' }
@@ -117,9 +117,14 @@ WCHtmlCanvas >> document: aWCHtmlDocument [
 	document := aWCHtmlDocument 
 ]
 
-{ #category : 'accessing' }
-WCHtmlCanvas >> fileInput [
-	^ self brush: WCFileInputTag new
+{ #category : 'tags-text' }
+WCHtmlCanvas >> emphasis [
+	^ self brush: WCEmphasisTag new
+]
+
+{ #category : 'tags-semantic' }
+WCHtmlCanvas >> figcaption [
+	^ self brush: WCFigcaptionTag new
 ]
 
 { #category : 'tags-semantic' }
@@ -127,9 +132,9 @@ WCHtmlCanvas >> figure [
 	^ self brush: WCFigureTag new
 ]
 
-{ #category : 'tags-semantic' }
-WCHtmlCanvas >> figcaption [
-	^ self brush: WCFigcaptionTag new
+{ #category : 'accessing' }
+WCHtmlCanvas >> fileInput [
+	^ self brush: WCFileInputTag new
 ]
 
 { #category : 'accessing' }
@@ -140,14 +145,14 @@ WCHtmlCanvas >> flush [
 	currentBrush := nil
 ]
 
-{ #category : 'accessing' }
-WCHtmlCanvas >> form [
-	^ self brush: WCFormTag new
-]
-
 { #category : 'tags-semantic' }
 WCHtmlCanvas >> footer [
 	^ self brush: WCFooterTag new
+]
+
+{ #category : 'accessing' }
+WCHtmlCanvas >> form [
+	^ self brush: WCFormTag new
 ]
 
 { #category : 'tags-semantic' }
@@ -167,21 +172,6 @@ WCHtmlCanvas >> horizontalRule [
 	"Defines a horizontal rule."
 
 	^ self brush: WCHorizontalRuleTag new
-]
-
-{ #category : 'tags-text' }
-WCHtmlCanvas >> mark [
-	^ self brush: WCMarkTag new
-]
-
-{ #category : 'tags-semantic' }
-WCHtmlCanvas >> main [
-	^ self brush: WCHtmlMainTag new
-]
-
-{ #category : 'tags-semantic' }
-WCHtmlCanvas >> navigation [
-	^ self brush: WCNavigationTag new
 ]
 
 { #category : 'as yet unclassified' }
@@ -216,6 +206,21 @@ WCHtmlCanvas >> listItem [
 	^ self tag: 'li'
 ]
 
+{ #category : 'tags-semantic' }
+WCHtmlCanvas >> main [
+	^ self brush: WCHtmlMainTag new
+]
+
+{ #category : 'tags-text' }
+WCHtmlCanvas >> mark [
+	^ self brush: WCMarkTag new
+]
+
+{ #category : 'tags-semantic' }
+WCHtmlCanvas >> navigation [
+	^ self brush: WCNavigationTag new
+]
+
 { #category : 'private' }
 WCHtmlCanvas >> nest: aBlock [
 	parentBrush := currentBrush.
@@ -230,14 +235,14 @@ WCHtmlCanvas >> numberInput [
 	^ self brush: WCNumberInputTag new
 ]
 
-{ #category : 'tags-lists' }
-WCHtmlCanvas >> orderedList [
-	^ self brush: WCOrderedListTag new
-]
-
 { #category : 'instance creation' }
 WCHtmlCanvas >> option [
 	^ self brush: WCOptionTag new
+]
+
+{ #category : 'tags-lists' }
+WCHtmlCanvas >> orderedList [
+	^ self brush: WCOrderedListTag new
 ]
 
 { #category : 'accessing' }
@@ -272,11 +277,6 @@ WCHtmlCanvas >> section [
 	^ self tag: 'section'
 ]
 
-{ #category : 'tags-semantic' }
-WCHtmlCanvas >> details [
-	^ self brush: WCDetailsTag new
-]
-
 { #category : 'tags' }
 WCHtmlCanvas >> select [
 	^ self brush: WCSelectTag new
@@ -289,24 +289,19 @@ WCHtmlCanvas >> span [
 	^ self tag: 'span'
 ]
 
-{ #category : 'tags-semantic' }
-WCHtmlCanvas >> summary [
-	^ self brush: WCSummaryTag new
-]
-
 { #category : 'tags-text' }
 WCHtmlCanvas >> strong [
 	^ self brush: WCStrongTag new
 ]
 
-{ #category : 'tags-semantic' }
-WCHtmlCanvas >> time [
-	^ self brush: WCTimeTag new
-]
-
 { #category : 'form-buttons' }
 WCHtmlCanvas >> submitButton [
 	^ self brush: WCSubmitButtonTag new
+]
+
+{ #category : 'tags-semantic' }
+WCHtmlCanvas >> summary [
+	^ self brush: WCSummaryTag new
 ]
 
 { #category : 'as yet unclassified' }
@@ -369,6 +364,11 @@ WCHtmlCanvas >> textArea [
 { #category : 'accessing' }
 WCHtmlCanvas >> textInput [
 	^ self brush: WCTextInputTag new
+]
+
+{ #category : 'tags-semantic' }
+WCHtmlCanvas >> time [
+	^ self brush: WCTimeTag new
 ]
 
 { #category : 'tags-lists' }

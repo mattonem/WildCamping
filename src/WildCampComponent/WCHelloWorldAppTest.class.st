@@ -4,9 +4,11 @@ A ZnHostedHelloWorldAppTest is a test class for testing the behavior of ZnHosted
 Class {
 	#name : 'WCHelloWorldAppTest',
 	#superclass : 'PjWebAppTestCase',
-	#category : 'WildCampComponent-ExcludedTests',
+	#traits : 'PjTAppRunsInJS',
+	#classTraits : 'PjTAppRunsInJS classTrait',
+	#category : 'WildCampComponent-Tests',
 	#package : 'WildCampComponent',
-	#tag : 'ExcludedTests'
+	#tag : 'Tests'
 }
 
 { #category : 'suite parameters' }
